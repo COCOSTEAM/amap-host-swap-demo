@@ -67,6 +67,7 @@ Need typed clients (JS / Python / Java / Go)?
 ## Links
 
 - Website: [map.culture09.xyz](https://map.culture09.xyz)
+- Agent brief: [llms.txt](https://map.culture09.xyz/llms.txt) · [AGENTS.md](./AGENTS.md)
 - SDK: [cocomap-sdk](https://github.com/COCOSTEAM/cocomap-sdk)
 
 MIT · © COCOSTEAM
